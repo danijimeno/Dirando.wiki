@@ -38,6 +38,58 @@
       ```
     - Status code: 423 Locked (WebDAV)
 
+### WebRestControllerOrder 
+ - Pay an order
+   - Method: 
+   - URL: 
+   - Result: 
+     ```sh
+       { Me da error}
+     ```
+    - Status code: 
+
+ - Return carriage size
+   - Method: GET
+   - URL: https://localhost:8443/rest/cartSize
+   - Result: 
+     ```sh
+       1
+     ```
+    - Status code: 200 (OK)
+
+ - Return carriage
+   - Method: GET
+   - URL: https://localhost:8443/rest/cartSize
+   - Result: 
+      Not empty car
+     ```sh
+       {"id": 2,"nombre": "Specialized Epic XCO 2017","desProducto": null,"precio": 2000,"valoracion": 0,"theBest": 0, "mustImprove": 0,"image": null,"stock": 0,"comments": null,"categoria": null,"bad": 0,"referencia": 0}
+     ```
+    - Status code: 200 (OK)
+       Empty car
+      ```sh
+       
+      ```
+    - Status code: 204 No Content
+
+ - Delete cart
+   - Method: DELETE
+   - URL: https://localhost:8443/rest/cart
+   - Result: 
+     ```sh
+       Cart Empty
+     ```
+    - Status code: 200 (OK)
+
+ - add to cart
+   - Method: PUT
+   - URL: https://localhost:8443/rest/cart
+   - Result: 
+     ```sh
+       Product added to cart
+     ```
+    - Status code: 200 (OK)
+
 ## AdminController Guide
 ### 
  
