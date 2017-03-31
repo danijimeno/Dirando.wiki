@@ -167,8 +167,7 @@
      ```
     - Status code: 200 (OK)
 
- - 
-Add new user
+ - Add new user
    - Method: POST
    - URL: https://localhost:8443/rest/user
    - Result: 
